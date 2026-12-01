@@ -41,7 +41,7 @@ export function StudentTemplate(data, id) {
     >
       <iframe
         class="h-full w-full"
-        src="${showreel}"
+        src="https://www.youtube.com/embed/${showreel}"
         title="YouTube video player"
         frameborder="0"
         allow="
