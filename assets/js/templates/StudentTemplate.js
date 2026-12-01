@@ -77,11 +77,31 @@ export function StudentTemplate(data, id) {
         <img
           onerror="hideParentElement(this)"
           class="h-full max-h-full w-full max-w-full rounded-lg object-cover object-center"
+          src="./assets/images/${id}/gallery01.gif"
+          alt=""
+          onclick="galleryView(this)"
+        />
+      </div>
+
+      <div class="aspect-square basis-45">
+        <img
+          onerror="hideParentElement(this)"
+          class="h-full max-h-full w-full max-w-full rounded-lg object-cover object-center"
           src="./assets/images/${id}/gallery02.png"
           alt=""
           onclick="galleryView(this)"
         />
       </div>
+      <div class="aspect-square basis-45">
+        <img
+          onerror="hideParentElement(this)"
+          class="h-full max-h-full w-full max-w-full rounded-lg object-cover object-center"
+          src="./assets/images/${id}/gallery02.gif"
+          alt=""
+          onclick="galleryView(this)"
+        />
+      </div>
+
       <div class="aspect-square basis-45">
         <img
           onerror="hideParentElement(this)"
@@ -95,11 +115,31 @@ export function StudentTemplate(data, id) {
         <img
           onerror="hideParentElement(this)"
           class="h-full max-h-full w-full max-w-full rounded-lg object-cover object-center"
+          src="./assets/images/${id}/gallery03.gif"
+          alt=""
+          onclick="galleryView(this)"
+        />
+      </div>
+
+      <div class="aspect-square basis-45">
+        <img
+          onerror="hideParentElement(this)"
+          class="h-full max-h-full w-full max-w-full rounded-lg object-cover object-center"
           src="./assets/images/${id}/gallery04.png"
           alt=""
           onclick="galleryView(this)"
         />
       </div>
+      <div class="aspect-square basis-45">
+        <img
+          onerror="hideParentElement(this)"
+          class="h-full max-h-full w-full max-w-full rounded-lg object-cover object-center"
+          src="./assets/images/${id}/gallery04.gif"
+          alt=""
+          onclick="galleryView(this)"
+        />
+      </div>
+
       <div class="aspect-square basis-45">
         <img
           onerror="hideParentElement(this)"
@@ -113,7 +153,26 @@ export function StudentTemplate(data, id) {
         <img
           onerror="hideParentElement(this)"
           class="h-full max-h-full w-full max-w-full rounded-lg object-cover object-center"
+          src="./assets/images/${id}/gallery05.gif"
+          alt=""
+          onclick="galleryView(this)"
+        />
+      </div>
+      
+      <div class="aspect-square basis-45">
+        <img
+          onerror="hideParentElement(this)"
+          class="h-full max-h-full w-full max-w-full rounded-lg object-cover object-center"
           src="./assets/images/${id}/gallery06.png"
+          alt=""
+          onclick="galleryView(this)"
+        />
+      </div>
+      <div class="aspect-square basis-45">
+        <img
+          onerror="hideParentElement(this)"
+          class="h-full max-h-full w-full max-w-full rounded-lg object-cover object-center"
+          src="./assets/images/${id}/gallery06.gif"
           alt=""
           onclick="galleryView(this)"
         />
